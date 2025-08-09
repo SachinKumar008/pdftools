@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JPG to PDF | FileMagic</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="tools.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">FileMagic</div>
+        <div class="nav-right">
+            <i class="fas fa-bars menu-icon" id="menuToggle"></i>
+            <i class="fas fa-ellipsis-v dots-icon" id="dotsMenu"></i>
+        </div>
+    </nav>
+
+    <main class="container tool-container">
+        <h1>JPG to PDF</h1>
+        <p class="tool-description">Convert JPG images to PDF in seconds</p>
+        
+        <div class="file-upload-area" id="dropZone">
+            <i class="fas fa-cloud-upload-alt"></i>
+            <h3>Select JPG images</h3>
+            <p>or drag and drop files here</p>
+            <input type="file" id="fileInput" accept="image/jpeg" multiple>
+        </div>
+        
+        <div class="tool-options">
+            <!-- Options will be added here -->
+        </div>
+        
+        <button class="btn convert-btn" disabled id="convertBtn">Convert to PDF</button>
+    </main>
+
+    <script src="main.js"></script>
+    <script src="jpg-to-pdf-script.js"></script>
+    <script src="file-upload.js"></script>
+</body>
+</html>

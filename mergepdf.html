@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merge PDF | FileMagic</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="tools.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">FileMagic</a>
+        <div class="nav-right">
+            <i class="fas fa-bars menu-icon" id="menuToggle"></i>
+            <i class="fas fa-ellipsis-v dots-icon" id="dotsMenu"></i>
+        </div>
+    </nav>
+
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-title">All Tools</div>
+            <i class="fas fa-times close-btn" id="closeSidebar"></i>
+        </div>
+        <!-- Sidebar content loaded from sidebar.js -->
+    </div>
+
+    <main class="container tool-container">
+        <h1>Merge PDF</h1>
+        <p class="tool-description">Combine multiple PDFs into one document</p>
+        
+        <div class="file-upload-area" id="dropZone">
+            <i class="fas fa-file-pdf"></i>
+            <h3>Select PDF files</h3>
+            <p>or drag and drop files here</p>
+            <input type="file" id="fileInput" accept=".pdf" multiple>
+        </div>
+        
+        <div class="file-preview" id="filePreview"></div>
+        
+        <div class="tool-options">
+            <div class="option-group">
+                <label class="option-title">Output Options</label>
+                <div class="option-row">
+                    <div class="option-item">
+                        <input type="radio" id="optimizeOn" name="optimize" checked>
+                        <label for="optimizeOn">Optimize output</label>
+                    </div>
+                    <div class="option-item">
+                        <input type="radio" id="optimizeOff" name="optimize">
+                        <label for="optimizeOff">Keep original quality</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <button class="btn convert-btn" disabled id="mergeBtn">Merge PDFs</button>
+    </main>
+
+    <script src="main.js"></script>
+    <script src="file-upload.js"></script>
+    <script src="mergepdf.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compress PDF | FileMagic</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="tools.css">
+    <link rel="stylesheet" href="navbar.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">FileMagic</a>
+        <div class="nav-right">
+            <i class="fas fa-bars menu-icon" id="menuToggle"></i>
+            <i class="fas fa-ellipsis-v dots-icon" id="dotsMenu"></i>
+        </div>
+    </nav>
+
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-title">All Tools</div>
+            <i class="fas fa-times close-btn" id="closeSidebar"></i>
+        </div>
+        <!-- Sidebar content loaded from sidebar.js -->
+    </div>
+
+    <main class="container tool-container">
+        <h1>Compress PDF</h1>
+        
+        <p class="tool-description">Reduce PDF file size while preserving quality</p>
+        
+        <div class="file-upload-area" id="dropZone">
+            <i class="fas fa-file-pdf"></i>
+            <h3>Select PDF file</h3>
+            <p>or drag and drop file here</p>
+            <input type="file" id="fileInput" accept=".pdf">
+        </div>
+        
+        <div class="tool-options">
+            <div class="option-group">
+                <label class="option-title">Compression Level</label>
+                <div class="option-row">
+                    <div class="option-item">
+                        <input type="radio" id="lowCompression" name="compression" value="low">
+                        <label for="lowCompression">Low (Best Quality)</label>
+                    </div>
+                    <div class="option-item">
+                        <input type="radio" id="mediumCompression" name="compression" value="medium" checked>
+                        <label for="mediumCompression">Medium (Recommended)</label>
+                    </div>
+                    <div class="option-item">
+                        <input type="radio" id="highCompression" name="compression" value="high">
+                        <label for="highCompression">High (Smallest Size)</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="preview-comparison">
+                <div class="original">
+                    <h4>Original</h4>
+                    <div class="file-info" id="originalInfo">
+                        <p>No file selected</p>
+                    </div>
+                </div>
+                <div class="arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="compressed">
+                    <h4>Compressed</h4>
+                    <div class="file-info" id="compressedInfo">
+                        <p>Estimate will appear here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <button class="btn convert-btn" disabled id="compressBtn">Compress PDF</button>
+    </main>
+
+    <script src="main.js"></script>
+    <script src="file-upload.js"></script>
+    <script src="compress.js"></script>
+    <script src="sidebar.js"></script>
+</body>
+</html>
